@@ -9,17 +9,17 @@ interface CarefitLogoProps {
 
 const SIZE_STYLES = {
   sm: {
-    icon: 26,
+    icon: 36,
     text: "text-base",
     gap: "gap-2",
   },
   md: {
-    icon: 32,
+    icon: 44,
     text: "text-xl",
     gap: "gap-2.5",
   },
   lg: {
-    icon: 40,
+    icon: 56,
     text: "text-2xl",
     gap: "gap-3",
   },
@@ -28,7 +28,7 @@ const SIZE_STYLES = {
 export function CarefitLogo({
   variant = "dark",
   size = "md",
-  showText = true,
+  showText = false,
   className = "",
 }: CarefitLogoProps) {
   const gradientId = useId();
