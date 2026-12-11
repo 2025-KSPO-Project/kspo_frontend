@@ -2,5 +2,8 @@
   command = "yarn build"
   publish = ".next"
 
+[build.environment]
+  YARN_ENABLE_IMMUTABLE_INSTALLS = "false"
+
 [[plugins]]
   package = "@netlify/plugin-nextjs"
