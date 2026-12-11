@@ -3,15 +3,14 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ANIMAL_CHARACTERS } from "@/constants/character";
+import { CarefitLogo } from "@/components/CarefitLogo";
 
 export function MainLanding() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-between bg-linear-to-b px-6 py-10">
       {/* 상단 로고 */}
       <header className="flex w-full justify-start">
-        <div className="flex items-center gap-2">
-          <span className="text-lg font-semibold text-black/90">Carefit</span>
-        </div>
+        <CarefitLogo variant="dark" size="sm" />
       </header>
 
       {/* 중앙 메인 카피 */}

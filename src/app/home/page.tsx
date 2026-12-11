@@ -1,6 +1,7 @@
 "use client";
 
 import { HomeCard } from "@/components/HomeCard";
+import { CarefitLogo } from "@/components/CarefitLogo";
 import { useAuthStore } from "@/lib/zustand/useAuthStore";
 
 export default function HomePage() {
@@ -17,8 +18,8 @@ export default function HomePage() {
         {/* 상단 헤더 (로고 + 사용자명) */}
         <header className="mb-6 flex items-center justify-between">
           <div>
-            <h1 className="text-2xl font-extrabold tracking-tight text-black">
-              Carefit
+            <h1>
+              <CarefitLogo variant="dark" size="md" />
             </h1>
             <p className="mt-2 text-xs text-black-50">
               {user?.name}님을 위한 추천 운동 라이프

@@ -1,0 +1,20 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="carefit-icon-grad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#86EFAC" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="12" fill="url(#carefit-icon-grad)" />
+  <path
+    d="M20 30.5C20 30.5 9.5 23.8 9.5 16.5C9.5 12.8 12.4 10 15.8 10C17.9 10 19.3 11.1 20 12.4C20.7 11.1 22.1 10 24.2 10C27.6 10 30.5 12.8 30.5 16.5C30.5 23.8 20 30.5 20 30.5Z"
+    fill="#FFFFFF"
+  />
+  <path
+    d="M12.5 19.5H15.8L17.8 15.5L20.8 23.2L23 18.2L24.6 19.5H27.5"
+    stroke="#10B981"
+    stroke-width="2.3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

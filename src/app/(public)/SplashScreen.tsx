@@ -1,13 +1,13 @@
 "use client";
 
+import { CarefitLogo } from "@/components/CarefitLogo";
+
 export function SplashScreen() {
   return (
     <main className="flex min-h-screen items-center justify-center bg-black">
       <div className="flex flex-col items-center gap-4">
         {/* 로고 */}
-        <div className="flex items-center gap-3">
-          <span className="text-xl font-semibold text-white">Carefit</span>
-        </div>
+        <CarefitLogo variant="light" size="lg" />
 
         {/* 로딩 인디케이터 */}
         <div className="flex items-center gap-2 text-xs text-gray-300">
